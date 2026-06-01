@@ -1,0 +1,98 @@
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+              url('images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.menu-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card img {
+  height: 200px;
+  object-fit: cover;
+  transition: all 0.3s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.about-img {
+  border-radius: 1.2rem;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.footer-social a {
+  transition: opacity 0.2s;
+}
+
+.footer-social a:hover {
+  opacity: 0.7;
+}
+
+.contact-form .form-control {
+  border-radius: 0.75rem;
+  border: 1px solid #dee2e6;
+  padding: 0.75rem 1rem;
+}
+
+.contact-form .form-control:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.btn-primary-custom {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  border-radius: 2rem;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+}
+
+.btn-primary-custom:hover {
+  background-color: #bb2d3b;
+  border-color: #b02a37;
+}
+
+.hero-btn {
+  border-radius: 3rem;
+  padding: 0.8rem 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 65vh;
+  }
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.7rem;
+  letter-spacing: -0.5px;
+}
